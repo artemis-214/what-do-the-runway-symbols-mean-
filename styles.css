@@ -1,3 +1,5 @@
+@import url('https://fonts.googleapis.com/css2?family=Roboto+Condensed:ital,wght@0,100..900;1,100..900&display=swap');
+
 :root {
     --bg: #0f172a;
     --panel: #02070f;
@@ -9,7 +11,7 @@
 }
 body {
     margin: 0;
-    font-family: system-ui, -apple-system, sans-serif;
+    font-family: 'Roboto Condensed', system-ui, -apple-system, sans-serif;
     background: var(--bg);
     color: var(--text);
     display: flex;
@@ -22,7 +24,7 @@ h1 {
     margin: 0 0 6px;
     font-size: 3rem;
 }
-p {
+p, li {
     text-align: center;
     color: var(--muted);
 }
@@ -54,7 +56,64 @@ svg:active {
 }
 .badge {
     background: #262626;
-    padding: 6px 12px;
+    padding: 2px 5px;
     border-radius: 8px;
     border: 1px solid #000000;
+}
+.bold {
+    font-weight: bold;
+    color: var(--accent);
+    font-size: 1.5rem;
+}
+.bold:hover, .badge:hover {
+    color: var(--ok);
+    font-size: 130%;
+    transition: all 0.3s ease;
+}
+.container {
+    display: flex;
+    flex-direction: column;
+    max-width: 800px;
+    outline: 1px solid var(--accent);
+    padding: 20px 100px 20px 100px;
+    outline-width: 0.5rem;
+    border-radius: 1rem;
+    font-size: 1.5rem;
+}
+#a2-scene {
+    width: min(92vw, 380px);
+    height: auto;
+    display: block;
+    background: #14532d;
+    border-radius: 12px;
+}
+.a2-controls {
+    width: min(92vw, 380px);
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+}
+.a2-control {
+    background: #000000;
+    padding: 10px 14px;
+    border-radius: 10px;
+    border: 1px solid #f1f3f5;
+    font-size: 0.9rem;
+    color: #f8fafc;
+}
+.a2-control label {
+    display: flex;
+    justify-content: space-between;
+    margin-bottom: 6px;
+    color: #f5f5f5;
+}
+.a2-control label strong { color: #f8fafc; }
+.a2-control input[type="range"] { width: 100%; accent-color: #EF4C4A; }
+.a2-control label.a2-toggle {
+    justify-content: flex-start;
+    align-items: center;
+    gap: 8px;
+    margin: 0;
+    cursor: pointer;
+    color: #f8fafc;
 }

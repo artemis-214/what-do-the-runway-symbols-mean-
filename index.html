@@ -5,117 +5,166 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>What are the runway signs?</title>
     <link rel="stylesheet" href="styles.css">
+    <script src="act-1.js" defer></script>
+    <script src="act-2.js" defer></script>
+
 </head>
 <body style="background-color: rgba(21, 26, 26, 0.888);">
     <div>
         <h1>What are the runway signs?</h1>
         <p style="text-align: center;"> Runway signs help the pilot safely takeoff and land in an airfield. The signs provide important context, and are VERY intentional!</p>
         <br>
-        <h2><strong>What do they mean?</strong></h3>
-        <h5>The big 2 digit number at either ends of a runway are called <span class="badge bg-grey">Runway Numbers</span></h5>
     </div>
-    <div class="card">
-        <svg id="compass" viewBox="-250 -250 500 500">
-            <circle r="200" fill="#f4e9cd" stroke="#000000" stroke-width="5" />
-            <g id="ticks"></g>
+    <h1 style="font-size: 2em;"><strong>But what do they mean?</strong></h1><br><br>
+    <div class="container">
+        <h5>The big 2 digit number at either ends of a runway are called <span class="badge bg-grey">Runway Numbers</span></h5>
+        <h5>They not only help seperate one runway from the other, but also acts as a secondary verification for a pilot when they come in for landing or get ready for takeoff.</h5>
+        <h5><span class="bold">FUN FACT!</span> The higher the lattitude, the more frequently the airfield needs to update the runway numbers (if they want to stay accurate, which in some cases they don't!) <br> This is because the headings are based on the <span class="bold">MAGNETIC POLES</span> of Earth, which due to the coriolis effect moves around quite a bit. Sooo, the closer you are to the poles, the more often the numbers need to be updated.</h5>
+    
+        <div class="card">
+            <svg id="compass" viewBox="-250 -250 500 500">
+                <circle r="200" fill="#f4e9cd" stroke="#000000" stroke-width="5" />
+                <g id="ticks"></g>
 
 
-            <g id="runway">
-            <rect x="-28" y="-124" width="56" height="248" rx="4" fill="#000000"/>
-            <line x1="0" y1="-68" x2="0" y2="68" stroke="#ffffff" stroke-width="2" stroke-dasharray="10 8" />
-            <text id="labelA" x="0" y="-84" fill="#ffffff" font-size="22" font-weight="800" text-anchor="middle" dominant-baseline="middle">09</text>
-            <text id="labelB" x="0" y="84" fill="#ffffff" font-size="22" font-weight="800" text-anchor="middle" dominant-baseline="middle" transform="rotate(180 0 84)">27</text>
-            </g>
+                <g id="runway">
+                <rect x="-28" y="-124" width="56" height="248" rx="4" fill="#000000"/>
+                <line x1="0" y1="-68" x2="0" y2="68" stroke="#ffffff" stroke-width="2" stroke-dasharray="10 8" />
+                <text id="labelA" x="0" y="-84" fill="#ffffff" font-size="22" font-weight="800" text-anchor="middle" dominant-baseline="middle">09</text>
+                <text id="labelB" x="0" y="84" fill="#ffffff" font-size="22" font-weight="800" text-anchor="middle" dominant-baseline="middle" transform="rotate(180 0 84)">27</text>
+                </g>
 
-            <circle r="0.1" fill="white" />
-        </svg>
+                <circle r="0.1" fill="white" />
+            </svg>
 
-        <div class="readout">
-            <span class="badge">Heading: <strong id="hdgOut">090°</strong></span>
-            <span class="badge">Runway: <strong id="rwyOut">09 / 27</strong></span>
+            <div class="readout">
+                <span class="badge">Heading: <strong id="hdgOut">090°</strong></span>
+                <span class="badge">Runway: <strong id="rwyOut">09 / 27</strong></span>
+            </div>
+        </div>
+        
+        <h5>Some airfields have more than one runway, pointing in the same direction. In this case, the runways are given letters.</h5>
+        <ul>
+            <li>For two runways in the same direction, they are labelled with a <span class="bold">L</span> and <span class="bold">R</span> (for left and right).</li>
+            <li>For three runways in the same direction, they are labelled with a <span class="bold">L</span>, <span class="bold">C</span> and <span class="bold">R</span> (for left, center and right).</li>
+            <li>If there are more, then the number is shifted forward by 1 degree, and the letters are repeated if needed.</li>
+        </ul>
+    </div>
+    <br><br>
+    <div class="container">
+        <h5>The striped lines at either ends of the runway show the <span class="badge">Runway threshold</span>. It helps the pilot understand how wide the runway is. The number of stripes is strictly regulated</h5>
+        <h5> For runways which have high buildings or obstruction leading up to the airfield, the usable runway threshold is displaced. That is shown by the small arrows leading up to the threshold.</h5>
+        <h5> The yellow, wide arrows indicate a blast pad. It is strictly unusable for landing, takeoff or taxiing. It helps reduce erosion.</h5>
+        <div class="card">
+        <svg id="a2-scene" viewBox="0 0 360 440" width="360" height="440"></svg>
+
+        <div class="a2-controls">
+            <div class="a2-control">
+            <label>Runway Width <strong id="a2-widthOut">150 ft · 12 stripes</strong></label>
+            <input id="a2-widthSlider" type="range" min="0" max="4" step="1" value="3" />
+            </div>
+            <div class="a2-control">
+            <label>Displaced Threshold <strong id="a2-dispOut">0 ft</strong></label>
+            <input id="a2-dispSlider" type="range" min="0" max="150" step="10" value="0" />
+            </div>
+            <div class="a2-control">
+            <label class="a2-toggle">
+                <input id="a2-blastToggle" type="checkbox" />
+                <span>Blast Pad / Stopway (yellow chevrons)</span>
+            </label>
+            </div>
+        </div>
         </div>
     </div>
+    <br><br>
+    <div class="container">
+        <h5>The two solid marks are aiming points for the pilot, when they are coming down for landing. The subsequent marks are at a constant interval, to inform the pilot of how much runway is left.</h5>
+        <div class="card">
+            <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 360 560" width="360" height="560">
+  
+  <rect x="0" y="0" width="360" height="560" fill="#14532d" />
+
+  
+  <rect x="90" y="16" width="180" height="528" fill="#000000" />
+
+  
+  <rect x="94" y="16" width="4" height="528" fill="#f8fafc" />
+  <rect x="262" y="16" width="4" height="528" fill="#f8fafc" />
+
+  
+  <rect x="90" y="534" width="180" height="6" fill="#f8fafc" />
+
+  
+  <g fill="#f8fafc">
     
+    <rect x="102" y="476" width="8" height="50" />
+    <rect x="115" y="476" width="8" height="50" />
+    <rect x="128" y="476" width="8" height="50" />
+    <rect x="141" y="476" width="8" height="50" />
+    <rect x="154" y="476" width="8" height="50" />
+    <rect x="167" y="476" width="8" height="50" />
+    
+    <rect x="185" y="476" width="8" height="50" />
+    <rect x="198" y="476" width="8" height="50" />
+    <rect x="211" y="476" width="8" height="50" />
+    <rect x="224" y="476" width="8" height="50" />
+    <rect x="237" y="476" width="8" height="50" />
+    <rect x="250" y="476" width="8" height="50" />
+  </g>
 
-    <script>
-        const svg = document.getElementById('compass');
-        const ticks = document.getElementById('ticks');
-        const runw = document.getElementById('runway');
-        const hdgOut = document.getElementById('hdgOut');
-        const rwyOut = document.getElementById('rwyOut');
-        const labA =  document.getElementById('labelA');
-        const labB = document.getElementById('labelB');
+  
+  <text x="180" y="446" fill="#f8fafc" font-family="system-ui, sans-serif" font-size="38" font-weight="800" text-anchor="middle" dominant-baseline="middle">27</text>
 
-        let heading = 90; // init
-        let drag = false;
-        
-        for (let d=0; d<360;d+=10) {
-            const rad = (d-90)*Math.PI/180;
-            const major = d%30 === 0;
-            const r1 = major ? 170 : 180;
-            const r2 = 190
+  
+  <g fill="#f8fafc">
+    <rect x="178" y="382" width="4" height="24" />
+    <rect x="178" y="340" width="4" height="24" />
+    <rect x="178" y="298" width="4" height="24" />
+    <rect x="178" y="256" width="4" height="24" />
+    <rect x="178" y="214" width="4" height="24" />
+    <rect x="178" y="172" width="4" height="24" />
+    <rect x="178" y="130" width="4" height="24" />
+    <rect x="178" y="88" width="4" height="24" />
+    <rect x="178" y="46" width="4" height="24" />
+  </g>
 
-            const line = document.createElementNS('http://www.w3.org/2000/svg', 'line');
-            line.setAttribute('x1', Math.cos(rad) * r1);
-            line.setAttribute('y1', Math.sin(rad) * r1);
-            line.setAttribute('x2', Math.cos(rad) * r2);
-            line.setAttribute('y2', Math.sin(rad) * r2);
-            line.setAttribute('stroke', major ? '#00000f' : '#000000');
-            line.setAttribute('stroke-width', major ? '2' : '1');
-            ticks.appendChild(line);
+  
+  <g fill="#f8fafc">
+    
+    <rect x="114" y="366" width="7" height="34" />
+    <rect x="126" y="366" width="7" height="34" />
+    <rect x="138" y="366" width="7" height="34" />
+    <rect x="215" y="366" width="7" height="34" />
+    <rect x="227" y="366" width="7" height="34" />
+    <rect x="239" y="366" width="7" height="34" />
 
-            if (d % 90 === 0) {
-                const text = document.createElementNS('http://www.w3.org/2000/svg', 'text');
-                const tr = 150;
-                text.setAttribute('x', Math.cos(rad) * tr);
-                text.setAttribute('y', Math.sin(rad) * tr);
-                text.setAttribute('fill', '#ef4444');
-                text.setAttribute('font-size', '28');
-                text.setAttribute('font-weight', '1000');
-                text.setAttribute('text-anchor', 'middle');
-                text.setAttribute('dominant-baseline', 'middle');
-                text.textContent = { 0: 'N', 90: 'E', 180: 'S', 270: 'W' }[d];
-                ticks.appendChild(text);
-            }
-        }
+    
+    <rect x="114" y="292" width="32" height="54" />
+    <rect x="214" y="292" width="32" height="54" />
 
-        function headingToDesignator(deg) {
-        let num = Math.round(deg / 10) % 36;
-        if (num === 0) num = 36;
-        return String(num).padStart(2, '0');
-        }
+    
+    <rect x="116" y="236" width="10" height="34" />
+    <rect x="132" y="236" width="10" height="34" />
+    <rect x="218" y="236" width="10" height="34" />
+    <rect x="234" y="236" width="10" height="34" />
 
-        function render() {
-        const endA = headingToDesignator(heading);
-        const endB = headingToDesignator((heading + 180) % 360);
-        runw.setAttribute('transform', `rotate(${heading})`);
-        labA.textContent = endA;
-        labB.textContent = endB;
-        hdgOut.textContent = String(Math.round(heading) % 360).padStart(3, '0') + '°';
-        rwyOut.textContent = `${endA} / ${endB}`;
-        }
+    
+    <rect x="116" y="182" width="10" height="34" />
+    <rect x="132" y="182" width="10" height="34" />
+    <rect x="218" y="182" width="10" height="34" />
+    <rect x="234" y="182" width="10" height="34" />
 
-        function updateFromPointer(e) {
-        const rect = svg.getBoundingClientRect();
-        const cx = rect.left + rect.width / 2;
-        const cy = rect.top + rect.height / 2;
-        const angle = Math.atan2(e.clientY - cy, e.clientX - cx) * (180 / Math.PI) + 90;
-        heading = (angle + 360) % 360;
-        render();
-        }
+    
+    <rect x="122" y="128" width="14" height="34" />
+    <rect x="224" y="128" width="14" height="34" />
 
-        svg.addEventListener('pointerdown', (e) => {
-        drag = true;
-        svg.setPointerCapture(e.pointerId);
-        updateFromPointer(e);
-        });
-        svg.addEventListener('pointermove', (e) => {
-        if (drag) updateFromPointer(e);
-        });
-        svg.addEventListener('pointerup', () => drag = false);
-        svg.addEventListener('pointercancel', () => drag = false);
+    
+    <rect x="122" y="74" width="14" height="34" />
+    <rect x="224" y="74" width="14" height="34" />
+  </g>
+</svg>
 
-        render();
-    </script>
+        </div>
+    </div>
 </body>
 </html>

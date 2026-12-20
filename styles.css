@@ -1,0 +1,85 @@
+:root {
+    --bg: #0f172a;
+    --panel: #1e293b;
+    --text: #f8fafc;
+    --muted: #94a3b8;
+    --accent: #38bdf8;
+    --ok: #22c55e;
+    --bad: #ef4444;
+}
+body {
+    margin: 0;
+    font-family: system-ui, -apple-system, sans-serif;
+    background: var(--bg);
+    color: var(--text);
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    padding: 24px 16px;
+
+    text-align: center;
+}
+h1 {
+    margin: 0 0 6px;
+    font-size: 3rem;
+}
+p {
+    margin: 0 0 18px;
+    color: var(--muted);
+    max-width: 560px;
+}
+.card {
+    background: var(--panel);
+    border-radius: 14px;
+    padding: 20px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 14px;
+}
+svg {
+    width: 400px;
+    height: 400px;
+    touch-action: none;
+    cursor: grab;
+    user-select: none;
+}
+svg:active { 
+    cursor: grabbing;
+}
+.readout {
+    display: flex;
+    gap: 20px;
+    font-size: 0.95rem;
+    flex-wrap: wrap;
+    justify-content: center;
+}
+.badge {
+    background: #0f172a;
+    padding: 6px 12px;
+    border-radius: 8px;
+    border: 1px solid #334155;
+}
+.buttons {
+    display: flex;
+    gap: 10px;
+    flex-wrap: wrap;
+    justify-content: center;
+}
+button {
+    background: var(--accent);
+    color: #082f49;
+    border: none;
+    border-radius: 8px;
+    padding: 9px 16px;
+    font-weight: 700;
+    cursor: pointer;
+}
+button.secondary {
+    background: #334155;
+    color: var(--text);
+}
+#status {
+    min-height: 22px;
+    font-weight: 600;
+}

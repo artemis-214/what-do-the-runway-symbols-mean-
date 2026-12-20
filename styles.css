@@ -1,8 +1,8 @@
 :root {
     --bg: #0f172a;
-    --panel: #1e293b;
+    --panel: #02070f;
     --text: #f8fafc;
-    --muted: #94a3b8;
+    --muted: #c0dfff;
     --accent: #38bdf8;
     --ok: #22c55e;
     --bad: #ef4444;
@@ -16,7 +16,6 @@ body {
     flex-direction: column;
     align-items: center;
     padding: 24px 16px;
-
     text-align: center;
 }
 h1 {
@@ -24,9 +23,8 @@ h1 {
     font-size: 3rem;
 }
 p {
-    margin: 0 0 18px;
+    text-align: center;
     color: var(--muted);
-    max-width: 560px;
 }
 .card {
     background: var(--panel);
@@ -55,31 +53,8 @@ svg:active {
     justify-content: center;
 }
 .badge {
-    background: #0f172a;
+    background: #262626;
     padding: 6px 12px;
     border-radius: 8px;
-    border: 1px solid #334155;
-}
-.buttons {
-    display: flex;
-    gap: 10px;
-    flex-wrap: wrap;
-    justify-content: center;
-}
-button {
-    background: var(--accent);
-    color: #082f49;
-    border: none;
-    border-radius: 8px;
-    padding: 9px 16px;
-    font-weight: 700;
-    cursor: pointer;
-}
-button.secondary {
-    background: #334155;
-    color: var(--text);
-}
-#status {
-    min-height: 22px;
-    font-weight: 600;
+    border: 1px solid #000000;
 }

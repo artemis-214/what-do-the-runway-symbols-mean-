@@ -55,7 +55,7 @@ svg:active {
     justify-content: center;
 }
 .badge {
-    background: #262626;
+    background: #000000;
     padding: 2px 5px;
     border-radius: 8px;
     border: 1px solid #000000;
@@ -95,19 +95,19 @@ svg:active {
 }
 .a2-control {
     background: #000000;
-    padding: 10px 14px;
+    padding: 12px 15px;
     border-radius: 10px;
-    border: 1px solid #f1f3f5;
+    border: 1px solid #ffffff;
     font-size: 0.9rem;
-    color: #f8fafc;
+    color: #ffffff;
 }
 .a2-control label {
     display: flex;
     justify-content: space-between;
     margin-bottom: 6px;
-    color: #f5f5f5;
+    color: #ffffff;
 }
-.a2-control label strong { color: #f8fafc; }
+.a2-control label strong { color: #ffffff; }
 .a2-control input[type="range"] { width: 100%; accent-color: #EF4C4A; }
 .a2-control label.a2-toggle {
     justify-content: flex-start;
@@ -115,5 +115,9 @@ svg:active {
     gap: 8px;
     margin: 0;
     cursor: pointer;
-    color: #f8fafc;
+    color: #ffffff;
+}
+h5 {
+    margin: 0.7em 0;
+    font-size: 1.5rem;
 }

@@ -5,8 +5,8 @@
     --panel: #02070f;
     --text: #f8fafc;
     --muted: #c0dfff;
-    --accent: #38bdf8;
-    --ok: #22c55e;
+    --accent: #11b4fb;
+    --ok: #1ce24d;
     --bad: #ef4444;
 }
 body {
@@ -75,7 +75,7 @@ svg:active {
     flex-direction: column;
     max-width: 800px;
     outline: 1px solid var(--accent);
-    padding: 20px 100px 20px 100px;
+    padding: 20px 90px 20px 90px;
     outline-width: 0.5rem;
     border-radius: 1rem;
     font-size: 1.5rem;
@@ -98,7 +98,7 @@ svg:active {
     padding: 12px 15px;
     border-radius: 10px;
     border: 1px solid #ffffff;
-    font-size: 0.9rem;
+    font-size: 1rem;
     color: #ffffff;
 }
 .a2-control label {
